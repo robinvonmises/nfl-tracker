@@ -1120,5 +1120,77 @@
   "away_first_downs": 11,
   "away_sacks": 1,
   "away_penalties": 8
+ },
+ {
+  "game_id": "71516060",
+  "home": "PIT",
+  "away": "DEN",
+  "home_pts": 27,
+  "away_pts": 5,
+  "overtime": false,
+  "home_q": [
+   14,
+   10,
+   0,
+   3
+  ],
+  "away_q": [
+   0,
+   5,
+   0,
+   0
+  ],
+  "home_total_yards": 247,
+  "home_pass_yards": 130,
+  "home_rush_yards": 117,
+  "home_turnovers": 1,
+  "home_possession": "26:08",
+  "home_first_downs": 12,
+  "home_sacks": 3,
+  "home_penalties": 2,
+  "away_total_yards": 205,
+  "away_pass_yards": 132,
+  "away_rush_yards": 73,
+  "away_turnovers": 3,
+  "away_possession": "33:52",
+  "away_first_downs": 17,
+  "away_sacks": 1,
+  "away_penalties": 6
+ },
+ {
+  "game_id": "71516076",
+  "home": "ARI",
+  "away": "WAS",
+  "home_pts": 17,
+  "away_pts": 27,
+  "overtime": false,
+  "home_q": [
+   0,
+   7,
+   0,
+   10
+  ],
+  "away_q": [
+   0,
+   7,
+   3,
+   17
+  ],
+  "home_total_yards": 315,
+  "home_pass_yards": 164,
+  "home_rush_yards": 151,
+  "home_turnovers": 6,
+  "home_possession": "28:52",
+  "home_first_downs": 18,
+  "home_sacks": 1,
+  "home_penalties": 2,
+  "away_total_yards": 234,
+  "away_pass_yards": 154,
+  "away_rush_yards": 80,
+  "away_turnovers": 1,
+  "away_possession": "31:08",
+  "away_first_downs": 15,
+  "away_sacks": 1,
+  "away_penalties": 0
  }
 ]

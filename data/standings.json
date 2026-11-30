@@ -4,9 +4,9 @@
   "team_name": "New York Giants",
   "division": "NFC East",
   "conference": "NFC",
-  "wins": 6,
+  "wins": 7,
   "losses": 3,
-  "win_percentage": 0.65,
+  "win_percentage": 0.682,
   "div_rank": 1,
   "conf_rank": 3
  },
@@ -15,9 +15,9 @@
   "team_name": "Washington Commanders",
   "division": "NFC East",
   "conference": "NFC",
-  "wins": 4,
+  "wins": 5,
   "losses": 5,
-  "win_percentage": 0.45,
+  "win_percentage": 0.5,
   "div_rank": 2,
   "conf_rank": 10
  },
@@ -49,8 +49,8 @@
   "division": "NFC South",
   "conference": "NFC",
   "wins": 3,
-  "losses": 7,
-  "win_percentage": 0.3,
+  "losses": 8,
+  "win_percentage": 0.273,
   "div_rank": 4,
   "conf_rank": 15
  },
@@ -71,8 +71,8 @@
   "division": "NFC South",
   "conference": "NFC",
   "wins": 3,
-  "losses": 7,
-  "win_percentage": 0.3,
+  "losses": 8,
+  "win_percentage": 0.273,
   "div_rank": 3,
   "conf_rank": 14
  },
@@ -104,10 +104,10 @@
   "division": "NFC West",
   "conference": "NFC",
   "wins": 6,
-  "losses": 4,
-  "win_percentage": 0.6,
+  "losses": 5,
+  "win_percentage": 0.545,
   "div_rank": 3,
-  "conf_rank": 8
+  "conf_rank": 9
  },
  {
   "abbr": "ARI",
@@ -115,8 +115,8 @@
   "division": "NFC West",
   "conference": "NFC",
   "wins": 3,
-  "losses": 8,
-  "win_percentage": 0.273,
+  "losses": 9,
+  "win_percentage": 0.25,
   "div_rank": 4,
   "conf_rank": 16
  },
@@ -125,9 +125,9 @@
   "team_name": "San Francisco 49ers",
   "division": "NFC West",
   "conference": "NFC",
-  "wins": 9,
+  "wins": 10,
   "losses": 1,
-  "win_percentage": 0.9,
+  "win_percentage": 0.909,
   "div_rank": 1,
   "conf_rank": 1
  },
@@ -136,9 +136,9 @@
   "team_name": "Minnesota Vikings",
   "division": "NFC North",
   "conference": "NFC",
-  "wins": 7,
+  "wins": 8,
   "losses": 3,
-  "win_percentage": 0.7,
+  "win_percentage": 0.727,
   "div_rank": 3,
   "conf_rank": 6
  },
@@ -162,7 +162,7 @@
   "losses": 5,
   "win_percentage": 0.545,
   "div_rank": 4,
-  "conf_rank": 9
+  "conf_rank": 8
  },
  {
   "abbr": "DET",
@@ -181,10 +181,10 @@
   "division": "AFC West",
   "conference": "AFC",
   "wins": 1,
-  "losses": 9,
-  "win_percentage": 0.1,
+  "losses": 10,
+  "win_percentage": 0.091,
   "div_rank": 4,
-  "conf_rank": 14
+  "conf_rank": 15
  },
  {
   "abbr": "KC",
@@ -202,9 +202,9 @@
   "team_name": "Las Vegas Raiders",
   "division": "AFC West",
   "conference": "AFC",
-  "wins": 4,
+  "wins": 5,
   "losses": 7,
-  "win_percentage": 0.364,
+  "win_percentage": 0.417,
   "div_rank": 3,
   "conf_rank": 10
  },
@@ -214,10 +214,10 @@
   "division": "AFC West",
   "conference": "AFC",
   "wins": 8,
-  "losses": 2,
-  "win_percentage": 0.8,
+  "losses": 3,
+  "win_percentage": 0.727,
   "div_rank": 1,
-  "conf_rank": 2
+  "conf_rank": 4
  },
  {
   "abbr": "MIA",
@@ -225,21 +225,21 @@
   "division": "AFC East",
   "conference": "AFC",
   "wins": 1,
-  "losses": 9,
-  "win_percentage": 0.1,
+  "losses": 10,
+  "win_percentage": 0.091,
   "div_rank": 4,
-  "conf_rank": 15
+  "conf_rank": 14
  },
  {
   "abbr": "NYJ",
   "team_name": "New York Jets",
   "division": "AFC East",
   "conference": "AFC",
-  "wins": 3,
+  "wins": 4,
   "losses": 8,
-  "win_percentage": 0.273,
+  "win_percentage": 0.333,
   "div_rank": 3,
-  "conf_rank": 12
+  "conf_rank": 11
  },
  {
   "abbr": "BUF",
@@ -257,11 +257,11 @@
   "team_name": "New England Patriots",
   "division": "AFC East",
   "conference": "AFC",
-  "wins": 5,
+  "wins": 6,
   "losses": 5,
-  "win_percentage": 0.5,
+  "win_percentage": 0.545,
   "div_rank": 2,
-  "conf_rank": 8
+  "conf_rank": 7
  },
  {
   "abbr": "IND",
@@ -269,8 +269,8 @@
   "division": "AFC South",
   "conference": "AFC",
   "wins": 3,
-  "losses": 8,
-  "win_percentage": 0.273,
+  "losses": 9,
+  "win_percentage": 0.25,
   "div_rank": 3,
   "conf_rank": 13
  },
@@ -279,9 +279,9 @@
   "team_name": "Houston Texans",
   "division": "AFC South",
   "conference": "AFC",
-  "wins": 4,
+  "wins": 5,
   "losses": 6,
-  "win_percentage": 0.4,
+  "win_percentage": 0.455,
   "div_rank": 2,
   "conf_rank": 9
  },
@@ -291,8 +291,8 @@
   "division": "AFC South",
   "conference": "AFC",
   "wins": 1,
-  "losses": 9,
-  "win_percentage": 0.1,
+  "losses": 10,
+  "win_percentage": 0.091,
   "div_rank": 4,
   "conf_rank": 16
  },
@@ -301,33 +301,33 @@
   "team_name": "Jacksonville Jaguars",
   "division": "AFC South",
   "conference": "AFC",
-  "wins": 7,
+  "wins": 8,
   "losses": 3,
-  "win_percentage": 0.7,
+  "win_percentage": 0.727,
   "div_rank": 1,
-  "conf_rank": 3
+  "conf_rank": 2
  },
  {
   "abbr": "CIN",
   "team_name": "Cincinnati Bengals",
   "division": "AFC North",
   "conference": "AFC",
-  "wins": 7,
+  "wins": 8,
   "losses": 3,
-  "win_percentage": 0.7,
+  "win_percentage": 0.727,
   "div_rank": 1,
-  "conf_rank": 4
+  "conf_rank": 3
  },
  {
   "abbr": "PIT",
   "team_name": "Pittsburgh Steelers",
   "division": "AFC North",
   "conference": "AFC",
-  "wins": 6,
+  "wins": 7,
   "losses": 4,
-  "win_percentage": 0.6,
-  "div_rank": 3,
-  "conf_rank": 7
+  "win_percentage": 0.636,
+  "div_rank": 2,
+  "conf_rank": 6
  },
  {
   "abbr": "CLE",
@@ -335,10 +335,10 @@
   "division": "AFC North",
   "conference": "AFC",
   "wins": 6,
-  "losses": 4,
-  "win_percentage": 0.6,
-  "div_rank": 2,
-  "conf_rank": 6
+  "losses": 5,
+  "win_percentage": 0.545,
+  "div_rank": 3,
+  "conf_rank": 8
  },
  {
   "abbr": "BAL",
@@ -346,9 +346,9 @@
   "division": "AFC North",
   "conference": "AFC",
   "wins": 4,
-  "losses": 7,
-  "win_percentage": 0.364,
+  "losses": 8,
+  "win_percentage": 0.333,
   "div_rank": 4,
-  "conf_rank": 11
+  "conf_rank": 12
  }
 ]
