@@ -60,8 +60,8 @@
   "division": "NFC South",
   "conference": "NFC",
   "wins": 3,
-  "losses": 7,
-  "win_percentage": 0.3,
+  "losses": 8,
+  "win_percentage": 0.273,
   "div_rank": 2,
   "conf_rank": 13
  },
@@ -81,9 +81,9 @@
   "team_name": "Carolina Panthers",
   "division": "NFC South",
   "conference": "NFC",
-  "wins": 5,
+  "wins": 6,
   "losses": 5,
-  "win_percentage": 0.5,
+  "win_percentage": 0.545,
   "div_rank": 1,
   "conf_rank": 4
  },
