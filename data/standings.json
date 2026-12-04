@@ -93,8 +93,8 @@
   "division": "NFC West",
   "conference": "NFC",
   "wins": 7,
-  "losses": 4,
-  "win_percentage": 0.636,
+  "losses": 5,
+  "win_percentage": 0.583,
   "div_rank": 2,
   "conf_rank": 7
  },
@@ -191,11 +191,11 @@
   "team_name": "Kansas City Chiefs",
   "division": "AFC West",
   "conference": "AFC",
-  "wins": 8,
+  "wins": 9,
   "losses": 3,
-  "win_percentage": 0.727,
-  "div_rank": 2,
-  "conf_rank": 5
+  "win_percentage": 0.75,
+  "div_rank": 1,
+  "conf_rank": 2
  },
  {
   "abbr": "LV",
@@ -216,8 +216,8 @@
   "wins": 8,
   "losses": 3,
   "win_percentage": 0.727,
-  "div_rank": 1,
-  "conf_rank": 4
+  "div_rank": 2,
+  "conf_rank": 5
  },
  {
   "abbr": "MIA",
@@ -305,7 +305,7 @@
   "losses": 3,
   "win_percentage": 0.727,
   "div_rank": 1,
-  "conf_rank": 2
+  "conf_rank": 3
  },
  {
   "abbr": "CIN",
@@ -316,7 +316,7 @@
   "losses": 3,
   "win_percentage": 0.727,
   "div_rank": 1,
-  "conf_rank": 3
+  "conf_rank": 4
  },
  {
   "abbr": "PIT",
